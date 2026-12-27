@@ -1,0 +1,15 @@
+student_id,name,grade
+1001,Ahmed,92
+1002,Mariam,85
+1003,Omar,47
+1004,Nour,76
+1005,Youssef,63
+1006,Salma,98
+1007,Ali,39
+1008,Laila,88
+1009,Khaled,71
+1010,Farah,54
+1011,Duplicate Example,82
+1011,Duplicate ID (will be skipped),90
+1012,Invalid Grade Example,abc
+1013,Out of Range Example,120

@@ -1,0 +1,28 @@
+STUDENT PERFORMANCE REPORT
+==================================
+
+Total students : 11
+Class average  : 72.27
+Highest grade  : 98.00
+Lowest grade   : 39.00
+Passed         : 9
+Failed         : 2
+Pass rate      : 81.8%
+Skipped rows   : 3
+Top student    : Salma (98.00)
+
+STUDENT RANKING
+------------------------------------------------
+Rank  ID            Name                   Grade    Result
+----------------------------------------------------------
+1     1006          Salma                  98.00      Pass
+2     1001          Ahmed                  92.00      Pass
+3     1008          Laila                  88.00      Pass
+4     1002          Mariam                 85.00      Pass
+5     1011          Duplicate Example      82.00      Pass
+6     1004          Nour                   76.00      Pass
+7     1009          Khaled                 71.00      Pass
+8     1005          Youssef                63.00      Pass
+9     1010          Farah                  54.00      Pass
+10    1003          Omar                   47.00      Fail
+11    1007          Ali                    39.00      Fail
